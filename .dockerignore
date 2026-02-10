@@ -1,0 +1,41 @@
+# Dependencies - CRITICAL: exclude node_modules
+node_modules/
+.npm/
+
+# Build outputs
+dist/
+build/
+
+# Tauri (not needed for web build)
+src-tauri/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+
+# Test files
+*.test.*
+*.spec.*
+__tests__/
